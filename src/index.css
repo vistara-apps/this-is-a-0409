@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-primary: hsl(220 70% 45%);
+  --color-accent: hsl(160 60% 50%);
+  --color-success: hsl(120 70% 40%);
+  --color-error: hsl(0 70% 50%);
+  --color-background: hsl(220 20% 98%);
+  --color-surface: hsl(0 0% 100%);
+  --color-neutral-100: hsl(0 0% 95%);
+  --color-neutral-900: hsl(0 0% 10%);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-neutral-900);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
